@@ -17,7 +17,6 @@
     tree
     go
     zig
-    sshpass
     nerd-fonts.jetbrains-mono
     siril
     shotwell
@@ -27,13 +26,11 @@
     imapsync
     flare-signal
     restic
-    qbittorrent
     mailsy
     libnotify
     julia-bin
     btop
     ouch-rar
-    boilr
     rapidraw
     kicad
     android-tools
