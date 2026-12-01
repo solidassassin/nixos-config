@@ -145,8 +145,13 @@ in
 
         "Mod+Left" = "window-focus-left";
         "Mod+Right" = "window-focus-right";
-        "Mod+Up" = "window-focus-up";
-        "Mod+Down" = "window-focus-down";
+        "Mod+Shift+Left" = "column-move-left";
+        "Mod+Shift+Right" = "column-move-right";
+
+        "Mod+Up" = "workspace-previous";
+        "Mod+Down" = "workspace-next";
+        "Mod+Shift+Up" = "window-move-to-workspace-previous";
+        "Mod+Shift+Down" = "window-move-to-workspace-next";
 
         "Mod+S" = "scratchpad-toggle";
         "Mod+Shift+S" = "window-move-to-scratchpad";
