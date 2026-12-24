@@ -30,11 +30,11 @@ let
       [
         {
           name = "Mod+${key}";
-          value = "workspace-switch ${ws}";
+          value = "workspace-switch --index ${ws}";
         }
         {
           name = "Mod+Shift+${key}";
-          value = "window-move-to-workspace ${ws}";
+          value = "window-move-to-workspace --index ${ws}";
         }
       ]
     ) (lib.range 1 10)
